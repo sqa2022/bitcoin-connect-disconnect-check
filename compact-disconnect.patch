@@ -1,0 +1,41 @@
+diff --git a/src/components/templates/disconnectSection.ts b/src/components/templates/disconnectSection.ts
+index b7d1bd8..258839f 100644
+--- a/src/components/templates/disconnectSection.ts
++++ b/src/components/templates/disconnectSection.ts
+@@ -4,25 +4,26 @@ import {disconnectIcon} from '../icons/disconnectIcon';
+ import store from '../../state/store';
+ 
+ export function disconnectSection(connectorName: string | undefined) {
+-  return html`<div class="mt-12">
++  return html`<div class="mt-12 flex flex-col items-center gap-2">
+     ${connectorName
+-      ? html`<span class="text-xs mb-1 ${classes['text-neutral-secondary']}"
++      ? html`<span
++          class="text-xs text-center ${classes['text-neutral-secondary']}"
+           >Connected through
+           <span class="font-bold">${connectorName}</span></span
+         >`
+       : null}
+ 
+-    <bci-button
++    <button
++      type="button"
+       @click=${handleDisconnect}
+-      ghost
+-      variant="neutral"
+-      class=${classes['hover-animation']}
++      class="inline-flex h-10 items-center justify-center gap-0.5 rounded-lg px-1
++        font-sans text-xs font-semibold [&>svg]:h-3 [&>svg]:w-3
++        ${classes.interactive} ${classes['hover-animation']}
++        ${classes['text-neutral-tertiary']}"
+     >
+       ${disconnectIcon}
+-      <span class="text-sm ${classes['text-neutral-tertiary']}"
+-        >Disconnect</span
+-      >
+-    </bci-button>
++      <span>Disconnect</span>
++    </button>
+   </div>`;
+ }
+ 

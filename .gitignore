@@ -1,0 +1,5 @@
+node_modules/
+bitcoin-connect/
+chrome-*/
+before.js
+after.js

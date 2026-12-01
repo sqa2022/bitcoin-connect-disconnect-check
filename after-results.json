@@ -1,0 +1,110 @@
+{
+  "browser": "Chrome/158.0.8127.88",
+  "revision": "after",
+  "checks": [
+    {
+      "width": 390,
+      "theme": "light",
+      "mode": "connected",
+      "iconWidth": 12,
+      "iconHeight": 12,
+      "gap": 2,
+      "labelGap": 8,
+      "targetHeight": 40,
+      "textColor": "rgb(162, 162, 162)",
+      "focus": true,
+      "keyboardActivation": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "mode": "connecting",
+      "iconWidth": 12,
+      "iconHeight": 12,
+      "gap": 2,
+      "labelGap": null,
+      "targetHeight": 40,
+      "textColor": "rgb(162, 162, 162)",
+      "focus": true,
+      "keyboardActivation": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "mode": "connected",
+      "iconWidth": 12,
+      "iconHeight": 12,
+      "gap": 2,
+      "labelGap": 8,
+      "targetHeight": 40,
+      "textColor": "rgb(82, 82, 82)",
+      "focus": true,
+      "keyboardActivation": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "mode": "connecting",
+      "iconWidth": 12,
+      "iconHeight": 12,
+      "gap": 2,
+      "labelGap": null,
+      "targetHeight": 40,
+      "textColor": "rgb(82, 82, 82)",
+      "focus": true,
+      "keyboardActivation": true
+    },
+    {
+      "width": 1000,
+      "theme": "light",
+      "mode": "connected",
+      "iconWidth": 12,
+      "iconHeight": 12,
+      "gap": 2,
+      "labelGap": 8,
+      "targetHeight": 40,
+      "textColor": "rgb(162, 162, 162)",
+      "focus": true,
+      "keyboardActivation": true
+    },
+    {
+      "width": 1000,
+      "theme": "light",
+      "mode": "connecting",
+      "iconWidth": 12,
+      "iconHeight": 12,
+      "gap": 2,
+      "labelGap": null,
+      "targetHeight": 40,
+      "textColor": "rgb(162, 162, 162)",
+      "focus": true,
+      "keyboardActivation": true
+    },
+    {
+      "width": 1000,
+      "theme": "dark",
+      "mode": "connected",
+      "iconWidth": 12,
+      "iconHeight": 12,
+      "gap": 2,
+      "labelGap": 8,
+      "targetHeight": 40,
+      "textColor": "rgb(82, 82, 82)",
+      "focus": true,
+      "keyboardActivation": true
+    },
+    {
+      "width": 1000,
+      "theme": "dark",
+      "mode": "connecting",
+      "iconWidth": 12,
+      "iconHeight": 12,
+      "gap": 2,
+      "labelGap": null,
+      "targetHeight": 40,
+      "textColor": "rgb(82, 82, 82)",
+      "focus": true,
+      "keyboardActivation": true
+    }
+  ]
+}

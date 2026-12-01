@@ -1,0 +1,9 @@
+{
+  "name": "bitcoin-connect-disconnect-check",
+  "version": "0.0.0",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "0.21.5",
+    "puppeteer-core": "24.39.1"
+  }
+}
